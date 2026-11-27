@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Pobierz Assembly IDE 1.1.0 dla Windows.">
+  <title>Assembly IDE — pobieranie</title>
+  <style>
+    :root { color-scheme: light; --ink:#18243a; --muted:#64718a; --line:#e2e8f0; --blue:#285de5; --blue-dark:#1e49bf; --paper:#fff; --bg:#f5f7fb; --green:#15805d; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color:inherit; }
+    .shell { width:min(100% - 32px, 1040px); margin:0 auto; }
+    header { padding:24px 0; }
+    .brand { display:flex; align-items:center; gap:11px; color:var(--ink); text-decoration:none; font-weight:750; letter-spacing:-.02em; }
+    .brand-icon { width:38px; height:38px; display:grid; place-items:center; border-radius:12px; background:#e8efff; color:var(--blue); font-weight:850; font-size:15px; }
+    main { padding:42px 0 70px; }
+    .hero { display:grid; grid-template-columns:1.15fr .85fr; gap:44px; align-items:center; padding:40px 0 48px; }
+    .eyebrow { color:var(--blue); font-size:.78rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { margin:12px 0 14px; font-size:clamp(2.5rem, 6vw, 4.35rem); line-height:1.04; letter-spacing:-.055em; }
+    .lead { max-width:570px; margin:0; color:var(--muted); font-size:1.12rem; }
+    .download { display:inline-flex; align-items:center; justify-content:center; gap:11px; min-height:56px; margin-top:27px; padding:0 24px; border-radius:13px; background:var(--blue); color:#fff; font-weight:750; text-decoration:none; box-shadow:0 8px 18px #285de52a; transition:background .15s, transform .15s; }
+    .download:hover { background:var(--blue-dark); transform:translateY(-1px); }
+    .download:focus-visible, a:focus-visible { outline:3px solid #8aa8ff; outline-offset:3px; }
+    .download svg { width:20px; height:20px; }
+    .download-note { margin:10px 0 0; color:var(--muted); font-size:.88rem; }
+    .art { min-height:280px; display:grid; place-items:center; position:relative; overflow:hidden; border:1px solid #e6ebf5; border-radius:28px; background:linear-gradient(145deg,#edf2ff,#f9fbff 65%,#e9f6f3); }
+    .art::before,.art::after { content:""; position:absolute; border:1px solid #d8e2fb; border-radius:50%; width:240px; height:240px; }
+    .art::after { width:310px; height:310px; }
+    .code { position:relative; z-index:1; width:min(82%,330px); padding:22px 24px; border:1px solid #e1e7f1; border-radius:17px; background:#fff; box-shadow:0 20px 45px #263a5c18; color:#66748c; font:500 .93rem/2 ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .code b { color:var(--blue); font-weight:700; }
+    .code i { color:var(--green); font-style:normal; }
+    .code span { color:#9ba6b8; }
+    .panel { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .card { padding:25px; border:1px solid var(--line); border-radius:18px; background:var(--paper); }
+    h2 { margin:0 0 13px; font-size:1.08rem; letter-spacing:-.015em; }
+    .details { display:grid; grid-template-columns:120px 1fr; gap:8px 14px; margin:0; font-size:.94rem; }
+    .details dt { color:var(--muted); }
+    .details dd { margin:0; font-weight:650; overflow-wrap:anywhere; }
+    .steps { margin:0; padding-left:1.2rem; color:#46536a; }
+    .steps li+li { margin-top:7px; }
+    .security { margin-top:20px; padding:20px 24px; border:1px solid #f0dfb7; border-radius:16px; background:#fffaf0; color:#6d5320; font-size:.91rem; }
+    .security strong { display:block; margin-bottom:4px; color:#5b4314; }
+    .hash { display:block; margin-top:8px; font: .78rem/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap:anywhere; }
+    footer { padding:23px 0 30px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem; }
+    @media (max-width:720px) { main { padding-top:18px; } .hero { grid-template-columns:1fr; gap:28px; padding-top:28px; } .art { min-height:220px; } .panel { grid-template-columns:1fr; gap:14px; } }
+    @media (max-width:420px) { .details { grid-template-columns:1fr; gap:0; } .details dd { margin-bottom:9px; } .card { padding:21px; } .download { width:100%; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; transition:none !important; } }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <a class="brand" href="#top" aria-label="Assembly IDE — strona pobierania"><span class="brand-icon" aria-hidden="true">A›</span><span>Assembly IDE</span></a>
+  </header>
+  <main id="top" class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <div class="eyebrow">Wersja 1.1.0 · Windows</div>
+        <h1 id="title">Assembly IDE</h1>
+        <p class="lead">Środowisko IDE do pracy z językiem asemblera. Pobierz instalator i rozpocznij konfigurację na swoim komputerze.</p>
+        <a class="download" href="./AssemblyIDE.exe" download="AssemblyIDE.exe" aria-label="Pobierz Assembly IDE w wersji 1.1.0">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 17.5v2A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Pobierz dla Windows
+        </a>
+        <p class="download-note">Plik .exe · 11,8 MB · wersja 1.1.0</p>
+      </div>
+      <div class="art" aria-label="Przykładowe kroki programu"><div class="code"><span>1.</span> Ustaw A na 10<br><span>2.</span> Ustaw B na 20<br><span>3.</span> Zwiększ A o B<br><span>4.</span> Wypisz napis <i>"Wynik: "</i></div></div>
+    </section>
+    <section class="panel" aria-label="Informacje o programie">
+      <article class="card">
+        <h2>Informacje o pliku</h2>
+        <dl class="details">
+          <dt>Program</dt><dd>Assembler IDE</dd>
+          <dt>Wersja</dt><dd>1.1.0</dd>
+          <dt>System</dt><dd>Windows</dd>
+          <dt>Wydawca</dt><dd>Mirosław P. i Aleksander M.</dd>
+          <dt>Rozmiar</dt><dd>12 402 916 B (ok. 11,8 MiB)</dd>
+        </dl>
+      </article>
+      <article class="card">
+        <h2>Instalacja</h2>
+        <ol class="steps">
+          <li>Pobierz plik <strong>AssemblyIDE.exe</strong>.</li>
+          <li>Otwórz go z folderu Pobrane.</li>
+          <li>Postępuj zgodnie z instrukcjami wyświetlanymi przez program instalacyjny.</li>
+        </ol>
+      </article>
+    </section>
+    <aside class="security" aria-label="Weryfikacja i bezpieczeństwo">
+      <strong>Sprawdź plik przed uruchomieniem</strong>
+      Ten plik nie ma podpisu cyfrowego. Windows może wyświetlić ostrzeżenie o nieznanym wydawcy. Uruchamiaj go tylko wtedy, gdy ufasz źródłu pobrania. Suma SHA-256 pozwala sprawdzić, czy pobrany plik jest zgodny z opublikowanym.
+      <code class="hash">SHA-256: FCB780804386E69D0D8D10E62B860397969FB9CD4776C4B50D6AE0F9E065D07B</code>
+    </aside>
+  </main>
+  <footer><div class="shell">Assembly IDE · Wydawca: Mirosław P. i Aleksander M.</div></footer>
+</body>
+</html>
